@@ -1,18 +1,29 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Gradle
+.gradle/
+build/
+run/
 
-# Other files and folders
+# IDEs
+.idea/
+.vscode/
 .settings/
+*.iml
+.project
+.classpath
+.factorypath
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Hidden files
+.DS_Store
+Thumbs.db
+Desktop.ini
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
